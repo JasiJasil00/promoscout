@@ -1,0 +1,455 @@
+candidate_id,status,rank,episodes,segments,severity,code,message
+J-E031_13800_15119+E032_12540_15438,approved,1.0,"31,32",Ep31 02:18.00-02:31.20 | Ep32 02:05.40-02:34.38,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.4 on cliffhanger
+J-E031_13800_15119+E032_12540_15438,approved,1.0,"31,32",Ep31 02:18.00-02:31.20 | Ep32 02:05.40-02:34.38,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E012_02680_03520+E013_02420_05260,approved,2.0,"12,13",Ep12 00:26.80-00:35.20 | Ep13 00:24.20-00:52.60,info,evidence_block_repaired,"cliffhanger: model cited 'E013-S02-B009', quote actually found in E013-S02-B008; repaired"
+J-E012_02680_03520+E013_02420_05260,approved,2.0,"12,13",Ep12 00:26.80-00:35.20 | Ep13 00:24.20-00:52.60,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.8 on emotion
+J-E012_02680_03520+E013_02420_05260,approved,2.0,"12,13",Ep12 00:26.80-00:35.20 | Ep13 00:24.20-00:52.60,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E036_11700_17680,approved,3.0,36,Ep36 01:57.00-02:56.80,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E036_11700_17680,approved,3.0,36,Ep36 01:57.00-02:56.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.8 on cliffhanger
+C-E001_06300_09820,approved,4.0,1,Ep1 01:03.00-01:38.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.6 on emotion
+C-E045_08050_12175,approved,5.0,45,Ep45 01:20.50-02:01.75,info,llm_heuristic_disagreement,LLM and heuristic differ by 6.8 on cliffhanger
+J-E042_03040_03979+E043_08600_11496,approved,7.0,"42,43",Ep42 00:30.40-00:39.80 | Ep43 01:26.00-01:54.96,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E044_04640_07040,approved,8.0,44,Ep44 00:46.40-01:10.40,info,evidence_block_repaired,"hook: model cited 'E044-S02-B026', quote actually found in E044-S02-B027; repaired"
+J-E046_07800_08900+E047_07150_09880,approved,9.0,"46,47",Ep46 01:18.00-01:29.00 | Ep47 01:11.50-01:38.80,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E034_03529_09000,approved,10.0,34,Ep34 00:35.30-01:30.00,info,evidence_block_repaired,"hook: model cited 'C-E034_03529_09000', quote actually found in E034-S01-B019; repaired"
+C-E034_03529_09000,approved,10.0,34,Ep34 00:35.30-01:30.00,info,evidence_block_repaired,"cliffhanger: model cited 'C-E034_03529_09000', quote actually found in E034-S01-B054; repaired"
+C-E016_04079_07580,approved,11.0,16,Ep16 00:40.80-01:15.80,info,evidence_block_repaired,"hook: model cited 'E016-S01-B034', quote actually found in E016-S01-B036; repaired"
+C-E016_04079_07580,approved,11.0,16,Ep16 00:40.80-01:15.80,warn,unsupported_interpretation,"emotion evidence quote is not in the clip text (possible fabrication): 'Gerald... [Shaken, Heartbroken]'"
+J-E011_01430_02230+E011_05600_08400,approved,12.0,"11,11",Ep11 00:14.30-00:22.30 | Ep11 00:56.00-01:24.00,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E021_00350_01500+E021_07050_09920,approved,13.0,"21,21",Ep21 00:03.50-00:15.00 | Ep21 01:10.50-01:39.20,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E018_08150_10500,approved,15.0,18,Ep18 01:21.50-01:45.00,info,evidence_block_repaired,"hook: model cited 'E018-S03-B016', quote actually found in E018-S03-B017; repaired"
+C-E029_02680_07430,approved,16.0,29,Ep29 00:26.80-01:14.30,info,evidence_block_repaired,"hook: model cited 'C-E029_02680_07430', quote actually found in E029-S02-B005; repaired"
+C-E029_02680_07430,approved,16.0,29,Ep29 00:26.80-01:14.30,info,evidence_block_repaired,"cliffhanger: model cited 'C-E029_02680_07430', quote actually found in E029-S02-B035; repaired"
+C-E029_02680_07430,approved,16.0,29,Ep29 00:26.80-01:14.30,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.1 on emotion
+C-E003_00850_06350,approved,17.0,3,Ep3 00:08.50-01:03.50,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E003_00850_06350,approved,17.0,3,Ep3 00:08.50-01:03.50,warn,invalid_reference,"cliffhanger cites block E033-S01-B037, which is not in this clip"
+C-E027_12460_15050,approved,18.0,27,Ep27 02:04.60-02:30.50,info,evidence_block_repaired,"hook: model cited 'C-E027_12460_15050', quote actually found in E027-S01-B081; repaired"
+C-E027_12460_15050,approved,18.0,27,Ep27 02:04.60-02:30.50,info,evidence_block_repaired,"cliffhanger: model cited 'C-E027_12460_15050', quote actually found in E027-S01-B091; repaired"
+C-E027_12460_15050,approved,18.0,27,Ep27 02:04.60-02:30.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.8 on cliffhanger
+J-E023_01680_02750+E023_05750_08400,approved,20.0,"23,23",Ep23 00:16.80-00:27.50 | Ep23 00:57.50-01:24.00,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E012_04180_05230+E013_02420_05260,duplicate,,"12,13",Ep12 00:41.80-00:52.30 | Ep13 00:24.20-00:52.60,info,evidence_block_repaired,"cliffhanger: model cited 'E013-S02-B009', quote actually found in E013-S02-B008; repaired"
+J-E012_04180_05230+E013_02420_05260,duplicate,,"12,13",Ep12 00:41.80-00:52.30 | Ep13 00:24.20-00:52.60,warn,duplicate,"overlaps J-E012_02680_03520+E013_02420_05260 (shared 28.4s, time IoU 0.60, text cosine 0.85)"
+J-E012_04180_05230+E013_02420_05260,duplicate,,"12,13",Ep12 00:41.80-00:52.30 | Ep13 00:24.20-00:52.60,info,llm_heuristic_disagreement,LLM and heuristic differ by 6.0 on emotion
+J-E012_04180_05230+E013_02420_05260,duplicate,,"12,13",Ep12 00:41.80-00:52.30 | Ep13 00:24.20-00:52.60,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E044_05560_07040+E045_06250_09080,duplicate,,"44,45",Ep44 00:55.60-01:10.40 | Ep45 01:02.50-01:30.80,warn,duplicate,"overlaps C-E045_08050_12175 (shared 10.3s, time IoU 0.14, text cosine 0.47)"
+J-E044_05560_07040+E045_06250_09080,duplicate,,"44,45",Ep44 00:55.60-01:10.40 | Ep45 01:02.50-01:30.80,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E031_13800_16000,duplicate,,31,Ep31 02:18.00-02:40.00,info,evidence_block_repaired,"hook: model cited 'E031-S01-B076', quote actually found in E031-S01-B078; repaired"
+C-E031_13800_16000,duplicate,,31,Ep31 02:18.00-02:40.00,warn,duplicate,"overlaps J-E031_13800_15119+E032_12540_15438 (shared 13.2s, time IoU 0.26, text cosine 0.56)"
+C-E031_13800_16000,duplicate,,31,Ep31 02:18.00-02:40.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 6.8 on cliffhanger
+J-E013_04580_05580+E014_00560_02500,duplicate,,"13,14",Ep13 00:45.80-00:55.80 | Ep14 00:05.60-00:25.00,warn,duplicate,"overlaps J-E012_02680_03520+E013_02420_05260 (shared 6.8s, time IoU 0.11, text cosine 0.45)"
+J-E013_04580_05580+E014_00560_02500,duplicate,,"13,14",Ep13 00:45.80-00:55.80 | Ep14 00:05.60-00:25.00,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E045_05180_09080,duplicate,,45,Ep45 00:51.80-01:30.80,info,evidence_block_repaired,"hook: model cited 'E045-S02-B004', quote actually found in E045-S02-B005; repaired"
+C-E045_05180_09080,duplicate,,45,Ep45 00:51.80-01:30.80,warn,duplicate,"overlaps C-E045_08050_12175 (shared 10.3s, time IoU 0.15, text cosine 0.48)"
+J-E044_04640_05550+E045_06250_09080,duplicate,,"44,45",Ep44 00:46.40-00:55.50 | Ep45 01:02.50-01:30.80,warn,duplicate,"overlaps C-E045_08050_12175 (shared 10.3s, time IoU 0.15, text cosine 0.49)"
+J-E044_04640_05550+E045_06250_09080,duplicate,,"44,45",Ep44 00:46.40-00:55.50 | Ep45 01:02.50-01:30.80,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E031_13800_15119+E032_00300_03279,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:03.00-00:32.80,warn,duplicate,"overlaps J-E031_13800_15119+E032_12540_15438 (shared 13.2s, time IoU 0.18, text cosine 0.51)"
+J-E031_13800_15119+E032_00300_03279,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:03.00-00:32.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.3 on emotion
+J-E031_13800_15119+E032_00300_03279,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:03.00-00:32.80,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E032_10720_15438,duplicate,,32,Ep32 01:47.20-02:34.38,warn,duplicate,"overlaps J-E031_13800_15119+E032_12540_15438 (shared 29.0s, time IoU 0.48, text cosine 0.81)"
+C-E036_05200_10550,candidate,,36,Ep36 00:52.00-01:45.50,info,evidence_block_repaired,"hook: model cited 'E036-S01-B031', quote actually found in E036-S01-B032; repaired"
+C-E036_05200_10550,candidate,,36,Ep36 00:52.00-01:45.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.3 on emotion
+J-E031_13800_15119+E032_05250_07940,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:52.50-01:19.40,warn,duplicate,"overlaps J-E031_13800_15119+E032_12540_15438 (shared 13.2s, time IoU 0.19, text cosine 0.45)"
+J-E031_13800_15119+E032_05250_07940,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:52.50-01:19.40,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E001_02050_03500+E001_07459_09820,duplicate,,"1,1",Ep1 00:20.50-00:35.00 | Ep1 01:14.60-01:38.20,warn,duplicate,"overlaps C-E001_06300_09820 (shared 23.6s, time IoU 0.47, text cosine 0.80)"
+J-E001_02050_03500+E001_07459_09820,duplicate,,"1,1",Ep1 00:20.50-00:35.00 | Ep1 01:14.60-01:38.20,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E001_04390_07430,duplicate,,1,Ep1 00:43.90-01:14.30,warn,duplicate,"overlaps C-E001_06300_09820 (shared 11.3s, time IoU 0.21, text cosine 0.44)"
+J-E013_06850_08050+E014_00560_02500,candidate,,"13,14",Ep13 01:08.50-01:20.50 | Ep14 00:05.60-00:25.00,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E034_03529_06010,duplicate,,34,Ep34 00:35.30-01:00.10,warn,duplicate,"overlaps C-E034_03529_09000 (shared 24.8s, time IoU 0.45, text cosine 0.86)"
+C-E013_04580_09640,duplicate,,13,Ep13 00:45.80-01:36.40,warn,duplicate,"overlaps J-E012_02680_03520+E013_02420_05260 (shared 6.8s, time IoU 0.08, text cosine 0.49)"
+C-E013_02420_05580,duplicate,,13,Ep13 00:24.20-00:55.80,warn,duplicate,"overlaps J-E012_02680_03520+E013_02420_05260 (shared 28.4s, time IoU 0.71, text cosine 0.84)"
+C-E013_02420_05580,duplicate,,13,Ep13 00:24.20-00:55.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.2 on emotion
+J-E015_04480_05570+E016_04420_05820,duplicate,,"15,16",Ep15 00:44.80-00:55.70 | Ep16 00:44.20-00:58.20,warn,duplicate,"overlaps C-E016_04079_07580 (shared 14.0s, time IoU 0.31, text cosine 0.65)"
+J-E015_04480_05570+E016_04420_05820,duplicate,,"15,16",Ep15 00:44.80-00:55.70 | Ep16 00:44.20-00:58.20,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E028_03770_06480,duplicate,,28,Ep28 00:37.70-01:04.80,warn,duplicate,"overlaps C-E028_03770_09280 (shared 27.1s, time IoU 0.49, text cosine 0.62)"
+C-E015_03400_08600,duplicate,,15,Ep15 00:34.00-01:26.00,warn,duplicate,"overlaps C-E015_04740_07259 (shared 25.2s, time IoU 0.48, text cosine 0.78)"
+C-E018_13980_19200,candidate,,18,Ep18 02:19.80-03:12.00,info,evidence_block_repaired,"cliffhanger: model cited 'E018-S05-B018', quote actually found in E018-S05-B017; repaired"
+C-E018_05620_10500,duplicate,,18,Ep18 00:56.20-01:45.00,warn,duplicate,"overlaps C-E018_08150_10500 (shared 23.5s, time IoU 0.48, text cosine 0.74)"
+J-E001_06300_07209+E002_03720_06050,duplicate,,"1,2",Ep1 01:03.00-01:12.10 | Ep2 00:37.20-01:00.50,info,evidence_block_repaired,"cliffhanger: model cited 'E001-S01-B043', quote actually found in E002-S01-B043; repaired"
+J-E001_06300_07209+E002_03720_06050,duplicate,,"1,2",Ep1 01:03.00-01:12.10 | Ep2 00:37.20-01:00.50,warn,duplicate,"overlaps C-E001_06300_09820 (shared 9.1s, time IoU 0.16, text cosine 0.37)"
+J-E001_06300_07209+E002_03720_06050,duplicate,,"1,2",Ep1 01:03.00-01:12.10 | Ep2 00:37.20-01:00.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.1 on emotion
+J-E001_06300_07209+E002_03720_06050,duplicate,,"1,2",Ep1 01:03.00-01:12.10 | Ep2 00:37.20-01:00.50,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E035_08980_10100+E036_08650_10550,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 01:26.50-01:45.50,warn,duplicate,"overlaps C-E036_05200_10550 (shared 19.0s, time IoU 0.29, text cosine 0.68)"
+J-E035_08980_10100+E036_08650_10550,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 01:26.50-01:45.50,warn,missing_context,newcomer lacks: Who Rupert and Catherine are; Why Alexander was presumed dead
+J-E035_08980_10100+E036_08650_10550,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 01:26.50-01:45.50,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E026_05580_06670+E027_04420_07370,candidate,,"26,27",Ep26 00:55.80-01:06.70 | Ep27 00:44.20-01:13.70,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E022_02120_03100+E023_05750_08400,duplicate,,"22,23",Ep22 00:21.20-00:31.00 | Ep23 00:57.50-01:24.00,warn,duplicate,"overlaps J-E023_01680_02750+E023_05750_08400 (shared 26.5s, time IoU 0.56, text cosine 0.87)"
+J-E022_02120_03100+E023_05750_08400,duplicate,,"22,23",Ep22 00:21.20-00:31.00 | Ep23 00:57.50-01:24.00,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E003_07700_10740,candidate,,3,Ep3 01:17.00-01:47.40,info,evidence_block_repaired,"cliffhanger: model cited 'E03-S03-B036', quote actually found in E003-S03-B036; repaired"
+C-E023_05750_08400,duplicate,,23,Ep23 00:57.50-01:24.00,info,evidence_block_repaired,"hook: model cited 'E023-S01-B026', quote actually found in E023-S01-B028; repaired"
+C-E023_05750_08400,duplicate,,23,Ep23 00:57.50-01:24.00,warn,duplicate,"overlaps J-E023_01680_02750+E023_05750_08400 (shared 26.5s, time IoU 0.71, text cosine 0.91)"
+C-E024_03250_07050,candidate,,24,Ep24 00:32.50-01:10.50,warn,missing_context,newcomer lacks: Why the noblewoman is targeting Juliana; Who the noblewoman is
+C-E025_04700_10700,candidate,,25,Ep25 00:47.00-01:47.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.1 on emotion
+J-E035_08980_10100+E036_05550_08550,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 00:55.50-01:25.50,warn,duplicate,"overlaps C-E036_05200_10550 (shared 30.0s, time IoU 0.46, text cosine 0.82)"
+J-E035_08980_10100+E036_05550_08550,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 00:55.50-01:25.50,warn,missing_context,newcomer lacks: Alexander's backstory; The exact relationship between Alexander and Juliana
+J-E035_08980_10100+E036_05550_08550,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 00:55.50-01:25.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.2 on emotion
+J-E035_08980_10100+E036_05550_08550,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 00:55.50-01:25.50,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E029_04000_09550,duplicate,,29,Ep29 00:40.00-01:35.50,warn,duplicate,"overlaps C-E029_02680_07430 (shared 34.3s, time IoU 0.50, text cosine 0.64)"
+C-E045_02180_07400,candidate,,45,Ep45 00:21.80-01:14.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.7 on emotion
+C-E036_10350_12680,duplicate,,36,Ep36 01:43.50-02:06.80,warn,duplicate,"overlaps C-E036_11700_17680 (shared 9.8s, time IoU 0.13, text cosine 0.49)"
+C-E001_05700_07850,duplicate,,1,Ep1 00:57.00-01:18.50,warn,duplicate,"overlaps C-E001_06300_09820 (shared 15.5s, time IoU 0.38, text cosine 0.56)"
+C-E011_06180_10660,duplicate,,11,Ep11 01:01.80-01:46.60,info,evidence_block_repaired,"cliffhanger: model cited 'E011-S02-B036', quote actually found in E011-S02-B037; repaired"
+C-E011_06180_10660,duplicate,,11,Ep11 01:01.80-01:46.60,warn,duplicate,"overlaps J-E011_01430_02230+E011_05600_08400 (shared 22.2s, time IoU 0.38, text cosine 0.59)"
+C-E011_06180_10660,duplicate,,11,Ep11 01:01.80-01:46.60,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.8 on cliffhanger
+C-E032_07120_11600,candidate,,32,Ep32 01:11.20-01:56.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.6 on emotion
+J-E027_12460_13260+E028_02480_05360,duplicate,,"27,28",Ep27 02:04.60-02:12.60 | Ep28 00:24.80-00:53.60,warn,duplicate,"overlaps C-E028_03770_09280 (shared 15.9s, time IoU 0.21, text cosine 0.43)"
+J-E027_12460_13260+E028_02480_05360,duplicate,,"27,28",Ep27 02:04.60-02:12.60 | Ep28 00:24.80-00:53.60,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E027_08800_09770+E028_02480_05360,duplicate,,"27,28",Ep27 01:28.00-01:37.70 | Ep28 00:24.80-00:53.60,warn,duplicate,"overlaps C-E028_03770_09280 (shared 15.9s, time IoU 0.20, text cosine 0.41)"
+J-E027_08800_09770+E028_02480_05360,duplicate,,"27,28",Ep27 01:28.00-01:37.70 | Ep28 00:24.80-00:53.60,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E033_06850_07900+E033_10750_13700,duplicate,,"33,33",Ep33 01:08.50-01:19.00 | Ep33 01:47.50-02:17.00,info,evidence_block_repaired,"cliffhanger: model cited 'E033-S01-B080', quote actually found in E033-S01-B081; repaired"
+J-E033_06850_07900+E033_10750_13700,duplicate,,"33,33",Ep33 01:08.50-01:19.00 | Ep33 01:47.50-02:17.00,warn,duplicate,"overlaps C-E033_05680_08450 (shared 10.5s, time IoU 0.18, text cosine 0.55)"
+J-E033_06850_07900+E033_10750_13700,duplicate,,"33,33",Ep33 01:08.50-01:19.00 | Ep33 01:47.50-02:17.00,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E029_04000_04910+E029_07430_09550,duplicate,,"29,29",Ep29 00:40.00-00:49.10 | Ep29 01:14.30-01:35.50,warn,duplicate,"overlaps C-E029_02680_07430 (shared 9.1s, time IoU 0.13, text cosine 0.31)"
+J-E029_04000_04910+E029_07430_09550,duplicate,,"29,29",Ep29 00:40.00-00:49.10 | Ep29 01:14.30-01:35.50,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E029_05660_06650+E029_07430_09550,duplicate,,"29,29",Ep29 00:56.60-01:06.50 | Ep29 01:14.30-01:35.50,warn,duplicate,"overlaps C-E029_02680_07430 (shared 9.9s, time IoU 0.14, text cosine 0.30)"
+J-E029_05660_06650+E029_07430_09550,duplicate,,"29,29",Ep29 00:56.60-01:06.50 | Ep29 01:14.30-01:35.50,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E035_08980_10100+E036_10580_12680,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 01:45.80-02:06.80,warn,duplicate,"overlaps C-E036_11700_17680 (shared 9.8s, time IoU 0.12, text cosine 0.49)"
+J-E035_08980_10100+E036_10580_12680,duplicate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 01:45.80-02:06.80,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E002_00000_03710,candidate,,2,Ep2 00:00.00-00:37.10,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.2 on emotion
+J-E027_00940_02120+E028_02480_05360,duplicate,,"27,28",Ep27 00:09.40-00:21.20 | Ep28 00:24.80-00:53.60,warn,duplicate,"overlaps C-E028_03770_09280 (shared 15.9s, time IoU 0.20, text cosine 0.41)"
+J-E027_00940_02120+E028_02480_05360,duplicate,,"27,28",Ep27 00:09.40-00:21.20 | Ep28 00:24.80-00:53.60,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E042_01789_02650+E043_00000_02580,candidate,,"42,43",Ep42 00:17.90-00:26.50 | Ep43 00:00.00-00:25.80,warn,missing_context,newcomer lacks: Exact prior relationship between Rupert and Alexander; What evidence proves Alexander is the true Duke
+J-E042_01789_02650+E043_00000_02580,candidate,,"42,43",Ep42 00:17.90-00:26.50 | Ep43 00:00.00-00:25.80,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E045_06700_10550,duplicate,,45,Ep45 01:07.00-01:45.50,warn,duplicate,"overlaps C-E045_08050_12175 (shared 25.0s, time IoU 0.46, text cosine 0.79)"
+C-E011_01430_06010,duplicate,,11,Ep11 00:14.30-01:00.10,warn,duplicate,"overlaps J-E011_01430_02230+E011_05600_08400 (shared 12.1s, time IoU 0.17, text cosine 0.56)"
+C-E015_00750_05570,duplicate,,15,Ep15 00:07.50-00:55.70,warn,duplicate,"overlaps C-E015_04740_07259 (shared 8.3s, time IoU 0.13, text cosine 0.53)"
+C-E001_10530_12750,candidate,,1,Ep1 01:45.30-02:07.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.6 on emotion
+C-E029_06450_10230,duplicate,,29,Ep29 01:04.50-01:42.30,warn,duplicate,"overlaps C-E029_02680_07430 (shared 9.8s, time IoU 0.13, text cosine 0.29)"
+C-E046_06580_11150,duplicate,,46,Ep46 01:05.80-01:51.50,warn,duplicate,"overlaps J-E046_07800_08900+E047_07150_09880 (shared 11.0s, time IoU 0.15, text cosine 0.27)"
+C-E046_06580_11150,duplicate,,46,Ep46 01:05.80-01:51.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on cliffhanger
+C-E047_06350_09880,duplicate,,47,Ep47 01:03.50-01:38.80,warn,unsupported_interpretation,"emotion evidence quote is not in the clip text (possible fabrication): 'Alexander, she tried to destroy you!'"
+C-E047_06350_09880,duplicate,,47,Ep47 01:03.50-01:38.80,warn,duplicate,"overlaps J-E046_07800_08900+E047_07150_09880 (shared 27.3s, time IoU 0.59, text cosine 0.83)"
+C-E003_04040_09160,duplicate,,3,Ep3 00:40.40-01:31.60,info,evidence_block_repaired,"hook: model cited 'C-E003_04040_09160', quote actually found in E003-S02-B014; repaired"
+C-E003_04040_09160,duplicate,,3,Ep3 00:40.40-01:31.60,info,evidence_block_repaired,"cliffhanger: model cited 'C-E003_04040_09160', quote actually found in E003-S03-B023; repaired"
+C-E003_04040_09160,duplicate,,3,Ep3 00:40.40-01:31.60,warn,duplicate,"overlaps C-E003_00850_06350 (shared 23.1s, time IoU 0.28, text cosine 0.56)"
+C-E029_08300_10880,candidate,,29,Ep29 01:23.00-01:48.80,warn,missing_context,newcomer lacks: Who ordered her imprisonment; What is inside her mother's ledger
+C-E029_08300_10880,candidate,,29,Ep29 01:23.00-01:48.80,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+J-E043_02180_03340+E043_08600_11496,duplicate,,"43,43",Ep43 00:21.80-00:33.40 | Ep43 01:26.00-01:54.96,warn,duplicate,"overlaps J-E042_03040_03979+E043_08600_11496 (shared 29.0s, time IoU 0.58, text cosine 0.83)"
+J-E043_02180_03340+E043_08600_11496,duplicate,,"43,43",Ep43 00:21.80-00:33.40 | Ep43 01:26.00-01:54.96,warn,weak_hook,hook score 3.0 < 4.0
+J-E043_02180_03340+E043_08600_11496,duplicate,,"43,43",Ep43 00:21.80-00:33.40 | Ep43 01:26.00-01:54.96,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.5 on hook
+J-E043_02180_03340+E043_08600_11496,duplicate,,"43,43",Ep43 00:21.80-00:33.40 | Ep43 01:26.00-01:54.96,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E046_07800_08900+E047_00000_02680,duplicate,,"46,47",Ep46 01:18.00-01:29.00 | Ep47 00:00.00-00:26.80,info,evidence_block_repaired,"cliffhanger: model cited 'E047-S02-B004', quote actually found in E047-S02-B003; repaired"
+J-E046_07800_08900+E047_00000_02680,duplicate,,"46,47",Ep46 01:18.00-01:29.00 | Ep47 00:00.00-00:26.80,warn,duplicate,"overlaps J-E046_07800_08900+E047_07150_09880 (shared 11.0s, time IoU 0.17, text cosine 0.29)"
+J-E046_07800_08900+E047_00000_02680,duplicate,,"46,47",Ep46 01:18.00-01:29.00 | Ep47 00:00.00-00:26.80,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+J-E046_07800_08900+E047_00000_02680,duplicate,,"46,47",Ep46 01:18.00-01:29.00 | Ep47 00:00.00-00:26.80,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E044_04640_05550+E045_03700_05150,duplicate,,"44,45",Ep44 00:46.40-00:55.50 | Ep45 00:37.00-00:51.50,warn,duplicate,"overlaps C-E044_04640_07040 (shared 9.1s, time IoU 0.24, text cosine 0.53)"
+J-E044_04640_05550+E045_03700_05150,duplicate,,"44,45",Ep44 00:46.40-00:55.50 | Ep45 00:37.00-00:51.50,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E043_09320_11496,duplicate,,43,Ep43 01:33.20-01:54.96,warn,duplicate,"overlaps J-E042_03040_03979+E043_08600_11496 (shared 21.8s, time IoU 0.57, text cosine 0.86)"
+C-E043_09320_11496,duplicate,,43,Ep43 01:33.20-01:54.96,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E043_09320_11496,duplicate,,43,Ep43 01:33.20-01:54.96,warn,missing_context,newcomer lacks: Exact nature of the treasonous plot; History between Alexander and the nobles
+C-E043_09320_11496,duplicate,,43,Ep43 01:33.20-01:54.96,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E003_09650_14030,duplicate,,3,Ep3 01:36.50-02:20.30,info,evidence_block_repaired,"cliffhanger: model cited 'E038-S01-B056', quote actually found in E003-S03-B034; repaired"
+C-E003_09650_14030,duplicate,,3,Ep3 01:36.50-02:20.30,warn,cliffhanger_early,cited cliffhanger ends 34.4s before the cut (window 6s)
+C-E003_09650_14030,duplicate,,3,Ep3 01:36.50-02:20.30,warn,duplicate,"overlaps C-E003_07700_10740 (shared 10.9s, time IoU 0.17, text cosine 0.68)"
+C-E003_09650_14030,duplicate,,3,Ep3 01:36.50-02:20.30,warn,weak_hook,hook score 3.0 < 4.0
+C-E003_09650_14030,duplicate,,3,Ep3 01:36.50-02:20.30,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.5 on emotion
+C-E043_00800_02800,duplicate,,43,Ep43 00:08.00-00:28.00,warn,duplicate,"overlaps J-E042_01789_02650+E043_00000_02580 (shared 17.8s, time IoU 0.49, text cosine 0.85)"
+C-E043_00800_02800,duplicate,,43,Ep43 00:08.00-00:28.00,warn,missing_context,newcomer lacks: Why the guards obey Alexander instead of Rupert; The identity of the characters
+C-E046_07800_10040,duplicate,,46,Ep46 01:18.00-01:40.40,warn,duplicate,"overlaps J-E046_07800_08900+E047_07150_09880 (shared 11.0s, time IoU 0.22, text cosine 0.32)"
+C-E046_07800_10040,duplicate,,46,Ep46 01:18.00-01:40.40,warn,missing_context,newcomer lacks: What specific history links Juliana to these three years mentioned
+C-E046_07800_10040,duplicate,,46,Ep46 01:18.00-01:40.40,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E028_07050_09280,duplicate,,28,Ep28 01:10.50-01:32.80,info,evidence_block_repaired,"hook: model cited 'E018-S05-B005', quote actually found in E028-S01-B054; repaired"
+C-E028_07050_09280,duplicate,,28,Ep28 01:10.50-01:32.80,warn,duplicate,"overlaps C-E028_03770_09280 (shared 22.3s, time IoU 0.40, text cosine 0.80)"
+C-E028_07050_09280,duplicate,,28,Ep28 01:10.50-01:32.80,warn,missing_context,newcomer lacks: Why Catherine hates Juliana; What the significance of the herbarium is
+C-E028_04820_07509,duplicate,,28,Ep28 00:48.20-01:15.10,warn,duplicate,"overlaps C-E028_03770_09280 (shared 26.9s, time IoU 0.49, text cosine 0.77)"
+C-E028_04820_07509,duplicate,,28,Ep28 00:48.20-01:15.10,warn,missing_context,newcomer lacks: The significance of the silver locket; What the relationship is between Rupert and the Duchess
+J-E027_12460_13260+E028_00229_01839,duplicate,,"27,28",Ep27 02:04.60-02:12.60 | Ep28 00:02.30-00:18.40,warn,duplicate,"overlaps C-E027_12460_15050 (shared 8.0s, time IoU 0.19, text cosine 0.32)"
+J-E027_12460_13260+E028_00229_01839,duplicate,,"27,28",Ep27 02:04.60-02:12.60 | Ep28 00:02.30-00:18.40,warn,missing_context,newcomer lacks: Who the Duchess is to Alexander; Why Catherine and Rupert want Juliana out of the way
+J-E027_12460_13260+E028_00229_01839,duplicate,,"27,28",Ep27 02:04.60-02:12.60 | Ep28 00:02.30-00:18.40,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E047_07880_10450,duplicate,,47,Ep47 01:18.80-01:44.50,warn,duplicate,"overlaps J-E046_07800_08900+E047_07150_09880 (shared 20.0s, time IoU 0.45, text cosine 0.67)"
+C-E021_00350_03579,duplicate,,21,Ep21 00:03.50-00:35.80,warn,duplicate,"overlaps J-E021_00350_01500+E021_07050_09920 (shared 11.5s, time IoU 0.19, text cosine 0.60)"
+C-E023_08150_13150,candidate,,23,Ep23 01:21.50-02:11.50,warn,weak_hook,hook score 3.0 < 4.0
+C-E023_08150_13150,candidate,,23,Ep23 01:21.50-02:11.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 6.8 on cliffhanger
+J-E021_03100_04040+E021_07050_09920,duplicate,,"21,21",Ep21 00:31.00-00:40.40 | Ep21 01:10.50-01:39.20,warn,duplicate,"overlaps J-E021_00350_01500+E021_07050_09920 (shared 28.7s, time IoU 0.58, text cosine 0.84)"
+J-E021_03100_04040+E021_07050_09920,duplicate,,"21,21",Ep21 00:31.00-00:40.40 | Ep21 01:10.50-01:39.20,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E015_06000_08600,duplicate,,15,Ep15 01:00.00-01:26.00,warn,duplicate,"overlaps C-E015_04740_07259 (shared 12.6s, time IoU 0.33, text cosine 0.60)"
+C-E015_06000_08600,duplicate,,15,Ep15 01:00.00-01:26.00,warn,missing_context,newcomer lacks: Who Alexander is to Juliana; Why the thugs are targeting her garden
+C-E043_00800_05080,duplicate,,43,Ep43 00:08.00-00:50.80,warn,duplicate,"overlaps J-E042_01789_02650+E043_00000_02580 (shared 17.8s, time IoU 0.30, text cosine 0.63)"
+C-E036_14580_19220,duplicate,,36,Ep36 02:25.80-03:12.20,warn,duplicate,"overlaps C-E036_11700_17680 (shared 31.0s, time IoU 0.41, text cosine 0.69)"
+C-E036_14580_19220,duplicate,,36,Ep36 02:25.80-03:12.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.2 on hook
+C-E009_07750_10190,candidate,,9,Ep9 01:17.50-01:41.90,info,evidence_block_repaired,"hook: model cited 'C-E009_07750_10190', quote actually found in E009-S01-B061; repaired"
+C-E009_07750_10190,candidate,,9,Ep9 01:17.50-01:41.90,info,evidence_block_repaired,"cliffhanger: model cited 'C-E009_07750_10190', quote actually found in E009-S02-B016; repaired"
+C-E009_07750_10190,candidate,,9,Ep9 01:17.50-01:41.90,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.5 on emotion
+C-E045_04890_07050,duplicate,,45,Ep45 00:48.90-01:10.50,info,evidence_block_repaired,"hook: model cited 'E021-S01-B020', quote actually found in E045-S02-B001; repaired"
+C-E045_04890_07050,duplicate,,45,Ep45 00:48.90-01:10.50,info,evidence_block_repaired,"cliffhanger: model cited 'E021-S03-B026', quote actually found in E045-S02-B005; repaired"
+C-E045_04890_07050,duplicate,,45,Ep45 00:48.90-01:10.50,warn,cliffhanger_early,cited cliffhanger ends 12.5s before the cut (window 6s)
+C-E045_04890_07050,duplicate,,45,Ep45 00:48.90-01:10.50,warn,duplicate,"overlaps C-E045_02180_07400 (shared 21.6s, time IoU 0.41, text cosine 0.58)"
+C-E028_02670_05360,duplicate,,28,Ep28 00:26.70-00:53.60,warn,duplicate,"overlaps C-E028_03770_09280 (shared 15.9s, time IoU 0.24, text cosine 0.43)"
+C-E028_02670_05360,duplicate,,28,Ep28 00:26.70-00:53.60,warn,missing_context,"newcomer lacks: Exact familial relations between Rupert, Catherine, and the Duchess"
+C-E027_08800_12840,candidate,,27,Ep27 01:28.00-02:08.40,info,evidence_block_repaired,"cliffhanger: model cited 'E027-S01-B084', quote actually found in E027-S01-B081; repaired"
+C-E027_08800_12840,candidate,,27,Ep27 01:28.00-02:08.40,warn,missing_context,newcomer lacks: Who the blond nobleman is; Who actually poisoned the Duchess
+C-E027_08800_12840,candidate,,27,Ep27 01:28.00-02:08.40,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E027_08800_12840,candidate,,27,Ep27 01:28.00-02:08.40,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E046_07800_13319,duplicate,,46,Ep46 01:18.00-02:13.20,warn,duplicate,"overlaps J-E046_07800_08900+E047_07150_09880 (shared 11.0s, time IoU 0.13, text cosine 0.25)"
+C-E046_07800_13319,duplicate,,46,Ep46 01:18.00-02:13.20,warn,missing_context,newcomer lacks: Why the High Priest has jurisdiction or personal animosity; What history Alexander and Catherine share with the couple
+C-E046_07800_13319,duplicate,,46,Ep46 01:18.00-02:13.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E018_10150_14850,duplicate,,18,Ep18 01:41.50-02:28.50,warn,duplicate,"overlaps C-E018_13980_19200 (shared 8.7s, time IoU 0.10, text cosine 0.28)"
+C-E018_10150_14850,duplicate,,18,Ep18 01:41.50-02:28.50,warn,missing_context,newcomer lacks: Who set the fire and why
+C-E044_02840_05100,candidate,,44,Ep44 00:28.40-00:51.00,warn,missing_context,newcomer lacks: What happened between them in the past; Why Alexander is acting so coldly
+C-E044_02840_05100,candidate,,44,Ep44 00:28.40-00:51.00,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E029_04000_06340,duplicate,,29,Ep29 00:40.00-01:03.40,warn,duplicate,"overlaps C-E029_02680_07430 (shared 23.4s, time IoU 0.49, text cosine 0.73)"
+C-E029_04000_06340,duplicate,,29,Ep29 00:40.00-01:03.40,warn,missing_context,newcomer lacks: What is inside the herbarium; Why Catherine hates Juliana so intensely
+C-E029_04000_06340,duplicate,,29,Ep29 00:40.00-01:03.40,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on cliffhanger
+C-E028_07050_12570,duplicate,,28,Ep28 01:10.50-02:05.70,warn,duplicate,"overlaps C-E028_03770_09280 (shared 22.3s, time IoU 0.25, text cosine 0.67)"
+C-E027_00940_04020,candidate,,27,Ep27 00:09.40-00:40.20,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E001_02050_07040,duplicate,,1,Ep1 00:20.50-01:10.40,warn,duplicate,"overlaps C-E001_06300_09820 (shared 7.4s, time IoU 0.10, text cosine 0.38)"
+C-E001_02050_07040,duplicate,,1,Ep1 00:20.50-01:10.40,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E047_03820_08180,duplicate,,47,Ep47 00:38.20-01:21.80,warn,duplicate,"overlaps J-E046_07800_08900+E047_07150_09880 (shared 10.3s, time IoU 0.14, text cosine 0.45)"
+C-E001_09580_11900,duplicate,,1,Ep1 01:35.80-01:59.00,warn,duplicate,"overlaps C-E001_10530_12750 (shared 13.7s, time IoU 0.43, text cosine 0.69)"
+C-E001_09580_11900,duplicate,,1,Ep1 01:35.80-01:59.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.1 on emotion
+C-E032_04340_07940,duplicate,,32,Ep32 00:43.40-01:19.40,warn,duplicate,"overlaps C-E032_07120_11600 (shared 8.2s, time IoU 0.11, text cosine 0.37)"
+C-E032_04340_07940,duplicate,,32,Ep32 00:43.40-01:19.40,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.2 on emotion
+C-E002_04760_07640,candidate,,2,Ep2 00:47.60-01:16.40,info,evidence_block_repaired,"hook: model cited 'E002-S01-B033', quote actually found in E002-S01-B034; repaired"
+C-E002_04760_07640,candidate,,2,Ep2 00:47.60-01:16.40,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on emotion
+C-E015_03400_05570,duplicate,,15,Ep15 00:34.00-00:55.70,info,evidence_block_repaired,"hook: model cited 'E015-S01-B024', quote actually found in E015-S01-B025; repaired"
+C-E015_03400_05570,duplicate,,15,Ep15 00:34.00-00:55.70,warn,duplicate,"overlaps C-E015_04740_07259 (shared 8.3s, time IoU 0.22, text cosine 0.57)"
+J-E026_05580_06670+E027_01320_04020,duplicate,,"26,27",Ep26 00:55.80-01:06.70 | Ep27 00:13.20-00:40.20,warn,duplicate,"overlaps J-E026_05580_06670+E027_04420_07370 (shared 10.9s, time IoU 0.16, text cosine 0.29)"
+J-E026_05580_06670+E027_01320_04020,duplicate,,"26,27",Ep26 00:55.80-01:06.70 | Ep27 00:13.20-00:40.20,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E043_07140_10620,duplicate,,43,Ep43 01:11.40-01:46.20,warn,duplicate,"overlaps J-E042_03040_03979+E043_08600_11496 (shared 20.2s, time IoU 0.38, text cosine 0.60)"
+C-E043_07140_10620,duplicate,,43,Ep43 01:11.40-01:46.20,warn,missing_context,newcomer lacks: Full background of the military ambush
+C-E043_07140_10620,duplicate,,43,Ep43 01:11.40-01:46.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E043_07140_10620,duplicate,,43,Ep43 01:11.40-01:46.20,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E026_05580_11550,duplicate,,26,Ep26 00:55.80-01:55.50,warn,duplicate,"overlaps J-E026_05580_06670+E027_04420_07370 (shared 10.9s, time IoU 0.12, text cosine 0.27)"
+C-E026_05580_11550,duplicate,,26,Ep26 00:55.80-01:55.50,warn,missing_context,newcomer lacks: Who Juliana actually is; Why the ring matters to the Duchess
+C-E026_05580_11550,duplicate,,26,Ep26 00:55.80-01:55.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E003_06000_08090,candidate,,3,Ep3 01:00.00-01:20.90,info,evidence_block_repaired,"hook: model cited 'E003-S02-B031', quote actually found in E003-S02-B033; repaired"
+C-E003_06000_08090,candidate,,3,Ep3 01:00.00-01:20.90,warn,missing_context,newcomer lacks: Why Juliana is being dragged away; Who the bearded stranger is
+C-E003_06000_08090,candidate,,3,Ep3 01:00.00-01:20.90,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E012_04180_08721,candidate,,12,Ep12 00:41.80-01:27.21,info,evidence_block_repaired,"cliffhanger: model cited 'E012-S01-B055', quote actually found in E012-S01-B054; repaired"
+C-E012_04180_08721,candidate,,12,Ep12 00:41.80-01:27.21,warn,weak_hook,hook score 2.0 < 4.0
+C-E012_04180_08721,candidate,,12,Ep12 00:41.80-01:27.21,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.0 on hook
+C-E027_07780_11180,duplicate,,27,Ep27 01:17.80-01:51.80,info,evidence_block_repaired,"hook: model cited 'E027-S01-B047', quote actually found in E027-S01-B048; repaired"
+C-E027_07780_11180,duplicate,,27,Ep27 01:17.80-01:51.80,warn,duplicate,"overlaps C-E027_08800_12840 (shared 23.8s, time IoU 0.47, text cosine 0.78)"
+C-E027_07780_11180,duplicate,,27,Ep27 01:17.80-01:51.80,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E032_01880_04900,candidate,,32,Ep32 00:18.80-00:49.00,warn,missing_context,newcomer lacks: Why Juliana is in chains; What is inside the ledger; The prior relationship between Catherine and Juliana
+C-E034_01550_04880,duplicate,,34,Ep34 00:15.50-00:48.80,warn,duplicate,"overlaps C-E034_03529_09000 (shared 13.5s, time IoU 0.18, text cosine 0.71)"
+J-E021_04880_05820+E021_07050_09920,duplicate,,"21,21",Ep21 00:48.80-00:58.20 | Ep21 01:10.50-01:39.20,warn,duplicate,"overlaps J-E021_00350_01500+E021_07050_09920 (shared 28.7s, time IoU 0.58, text cosine 0.83)"
+J-E021_04880_05820+E021_07050_09920,duplicate,,"21,21",Ep21 00:48.80-00:58.20 | Ep21 01:10.50-01:39.20,info,multi_segment,joined from separate moments; check the cut feels natural
+J-E025_04440_05420+E025_09020_11440,duplicate,,"25,25",Ep25 00:44.40-00:54.20 | Ep25 01:30.20-01:54.40,warn,duplicate,"overlaps C-E025_04700_10700 (shared 24.0s, time IoU 0.34, text cosine 0.59)"
+J-E025_04440_05420+E025_09020_11440,duplicate,,"25,25",Ep25 00:44.40-00:54.20 | Ep25 01:30.20-01:54.40,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E042_02340_05380,duplicate,,42,Ep42 00:23.40-00:53.80,warn,duplicate,"overlaps J-E042_03040_03979+E043_08600_11496 (shared 9.4s, time IoU 0.16, text cosine 0.29)"
+C-E042_02340_05380,duplicate,,42,Ep42 00:23.40-00:53.80,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E042_02340_05380,duplicate,,42,Ep42 00:23.40-00:53.80,warn,missing_context,newcomer lacks: Alexander's backstory and why everyone thought he was dead; The exact relationship between Rupert and Alexander
+C-E003_01639_04330,duplicate,,3,Ep3 00:16.40-00:43.30,warn,duplicate,"overlaps C-E003_00850_06350 (shared 26.9s, time IoU 0.49, text cosine 0.78)"
+C-E003_01639_04330,duplicate,,3,Ep3 00:16.40-00:43.30,warn,missing_context,newcomer lacks: Who the rival woman is; Why her family is turning against her
+C-E003_01639_04330,duplicate,,3,Ep3 00:16.40-00:43.30,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.5 on clarity
+C-E003_01639_04330,duplicate,,3,Ep3 00:16.40-00:43.30,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E031_11820_14040,candidate,,31,Ep31 01:58.20-02:20.40,info,evidence_block_repaired,"hook: model cited 'E031-S01-B065', quote actually found in E031-S01-B066; repaired"
+C-E031_11820_14040,candidate,,31,Ep31 01:58.20-02:20.40,warn,missing_context,newcomer lacks: Why Juliana is imprisoned in chains; What Catherine's exact grudge is
+C-E003_09170_11250,duplicate,,3,Ep3 01:31.70-01:52.50,warn,duplicate,"overlaps C-E003_07700_10740 (shared 15.7s, time IoU 0.44, text cosine 0.73)"
+C-E003_09170_11250,duplicate,,3,Ep3 01:31.70-01:52.50,warn,missing_context,newcomer lacks: Who the bearded stranger is; Why her family is banishing her
+J-E031_13800_15119+E032_03320_04900,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:33.20-00:49.00,warn,duplicate,"overlaps J-E031_13800_15119+E032_12540_15438 (shared 13.2s, time IoU 0.23, text cosine 0.51)"
+J-E031_13800_15119+E032_03320_04900,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:33.20-00:49.00,warn,missing_context,newcomer lacks: Why Juliana is imprisoned; Who Catherine is to Juliana
+J-E031_13800_15119+E032_03320_04900,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:33.20-00:49.00,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+J-E031_13800_15119+E032_03320_04900,duplicate,,"31,32",Ep31 02:18.00-02:31.20 | Ep32 00:33.20-00:49.00,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E002_06350_10240,duplicate,,2,Ep2 01:03.50-01:42.40,warn,duplicate,"overlaps C-E002_04760_07640 (shared 12.9s, time IoU 0.24, text cosine 0.58)"
+C-E011_05600_08400,duplicate,,11,Ep11 00:56.00-01:24.00,warn,duplicate,"overlaps J-E011_01430_02230+E011_05600_08400 (shared 28.0s, time IoU 0.78, text cosine 0.90)"
+C-E011_05600_08400,duplicate,,11,Ep11 00:56.00-01:24.00,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E011_05600_08400,duplicate,,11,Ep11 00:56.00-01:24.00,warn,missing_context,newcomer lacks: What they are supposedly searching for; Relationship between Gerald and Juliana
+C-E011_05600_08400,duplicate,,11,Ep11 00:56.00-01:24.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E011_05600_08400,duplicate,,11,Ep11 00:56.00-01:24.00,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E013_07120_09640,duplicate,,13,Ep13 01:11.20-01:36.40,warn,duplicate,"overlaps J-E013_06850_08050+E014_00560_02500 (shared 9.3s, time IoU 0.20, text cosine 0.46)"
+C-E013_07120_09640,duplicate,,13,Ep13 01:11.20-01:36.40,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E013_07120_09640,duplicate,,13,Ep13 01:11.20-01:36.40,warn,missing_context,newcomer lacks: What is hidden in the briars; Why she has to crawl through them
+C-E027_03490_07370,duplicate,,27,Ep27 00:34.90-01:13.70,warn,duplicate,"overlaps J-E026_05580_06670+E027_04420_07370 (shared 29.5s, time IoU 0.59, text cosine 0.86)"
+C-E027_03490_07370,duplicate,,27,Ep27 00:34.90-01:13.70,warn,missing_context,newcomer lacks: Who the blond nobleman and Lady Catherine are to the Duchess; Why Juliana is in the Duchess's private chamber
+C-E007_06150_09000,candidate,,7,Ep7 01:01.50-01:30.00,warn,missing_context,newcomer lacks: Who the scarred man is and his exact relationship to Juliana
+C-E007_06150_09000,candidate,,7,Ep7 01:01.50-01:30.00,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E029_00509_04650,duplicate,,29,Ep29 00:05.10-00:46.50,warn,duplicate,"overlaps C-E029_02680_07430 (shared 19.7s, time IoU 0.28, text cosine 0.63)"
+C-E029_00509_04650,duplicate,,29,Ep29 00:05.10-00:46.50,warn,missing_context,newcomer lacks: Why Catherine hates Juliana; What the broader conflict is regarding the castle or magistrate
+C-E029_00509_04650,duplicate,,29,Ep29 00:05.10-00:46.50,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E012_02680_05230,duplicate,,12,Ep12 00:26.80-00:52.30,warn,duplicate,"overlaps J-E012_02680_03520+E013_02420_05260 (shared 8.4s, time IoU 0.16, text cosine 0.52)"
+C-E012_02680_05230,duplicate,,12,Ep12 00:26.80-00:52.30,warn,missing_context,newcomer lacks: What the signet ring represents; The exact relationship between Clarissa and Juliana
+C-E031_09120_12200,candidate,,31,Ep31 01:31.20-02:02.00,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E047_06000_08180,duplicate,,47,Ep47 01:00.00-01:21.80,warn,duplicate,"overlaps J-E046_07800_08900+E047_07150_09880 (shared 10.3s, time IoU 0.21, text cosine 0.53)"
+C-E047_06000_08180,duplicate,,47,Ep47 01:00.00-01:21.80,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E047_06000_08180,duplicate,,47,Ep47 01:00.00-01:21.80,warn,missing_context,newcomer lacks: Why Catherine aided poison in the first place; The exact prior relationship between Catherine and Alexander
+C-E047_06000_08180,duplicate,,47,Ep47 01:00.00-01:21.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.0 on clarity
+C-E047_06000_08180,duplicate,,47,Ep47 01:00.00-01:21.80,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E044_00320_04640,duplicate,,44,Ep44 00:03.20-00:46.40,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E044_00320_04640,duplicate,,44,Ep44 00:03.20-00:46.40,warn,duplicate,"overlaps C-E044_02840_05100 (shared 18.0s, time IoU 0.38, text cosine 0.66)"
+C-E044_00320_04640,duplicate,,44,Ep44 00:03.20-00:46.40,warn,missing_context,newcomer lacks: Why were Lord Sterling and Rupert arrested?; Why did Catherine think Alexander was dead for three years?
+C-E022_02120_04560,duplicate,,22,Ep22 00:21.20-00:45.60,warn,duplicate,"overlaps C-E022_02200_06950 (shared 23.6s, time IoU 0.49, text cosine 0.68)"
+C-E022_02120_04560,duplicate,,22,Ep22 00:21.20-00:45.60,warn,missing_context,newcomer lacks: Who Toby is; Why she has to sneak in disguised as a maid
+C-E022_02120_04560,duplicate,,22,Ep22 00:21.20-00:45.60,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E001_06880_12750,duplicate,,1,Ep1 01:08.80-02:07.50,warn,duplicate,"overlaps C-E001_06300_09820 (shared 29.4s, time IoU 0.46, text cosine 0.79)"
+C-E004_11480_15140,candidate,,4,Ep4 01:54.80-02:31.40,warn,weak_hook,hook score 3.0 < 4.0
+C-E004_11480_15140,candidate,,4,Ep4 01:54.80-02:31.40,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on hook
+C-E043_02180_06800,candidate,,43,Ep43 00:21.80-01:08.00,info,evidence_block_repaired,"cliffhanger: model cited 'E043-S01-B054', quote actually found in E043-S01-B055; repaired"
+C-E043_02180_06800,candidate,,43,Ep43 00:21.80-01:08.00,warn,missing_context,newcomer lacks: Who Alexander is prior to being declared dead; The relationship between all the nobles
+C-E043_02180_06800,candidate,,43,Ep43 00:21.80-01:08.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E043_02180_06800,candidate,,43,Ep43 00:21.80-01:08.00,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E025_02280_06250,duplicate,,25,Ep25 00:22.80-01:02.50,warn,duplicate,"overlaps C-E025_04700_10700 (shared 15.5s, time IoU 0.18, text cosine 0.43)"
+C-E025_02280_06250,duplicate,,25,Ep25 00:22.80-01:02.50,warn,missing_context,newcomer lacks: Why Lady Catherine punished Juliana
+C-E029_05660_07809,duplicate,,29,Ep29 00:56.60-01:18.10,warn,duplicate,"overlaps C-E029_02680_07430 (shared 17.7s, time IoU 0.35, text cosine 0.61)"
+C-E029_05660_07809,duplicate,,29,Ep29 00:56.60-01:18.10,warn,missing_context,newcomer lacks: Who the husband is; Why Juliana is imprisoned
+C-E029_05660_07809,duplicate,,29,Ep29 00:56.60-01:18.10,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E032_11950_14230,duplicate,,32,Ep32 01:59.50-02:22.30,info,evidence_block_repaired,"cliffhanger: model cited 'E032-S01-B106', quote actually found in E032-S01-B107; repaired"
+C-E032_11950_14230,duplicate,,32,Ep32 01:59.50-02:22.30,warn,duplicate,"overlaps J-E031_13800_15119+E032_12540_15438 (shared 16.9s, time IoU 0.35, text cosine 0.61)"
+C-E032_11950_14230,duplicate,,32,Ep32 01:59.50-02:22.30,warn,missing_context,newcomer lacks: Why Juliana is chained; The history of their conflict
+C-E032_11950_14230,duplicate,,32,Ep32 01:59.50-02:22.30,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.4 on emotion
+C-E021_03100_07550,duplicate,,21,Ep21 00:31.00-01:15.50,warn,duplicate,"overlaps J-E021_00350_01500+E021_07050_09920 (shared 5.0s, time IoU 0.06, text cosine 0.54)"
+C-E021_03100_07550,duplicate,,21,Ep21 00:31.00-01:15.50,warn,weak_hook,hook score 3.0 < 4.0
+C-E021_03100_07550,duplicate,,21,Ep21 00:31.00-01:15.50,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E021_04880_09920,duplicate,,21,Ep21 00:48.80-01:39.20,warn,duplicate,"overlaps J-E021_00350_01500+E021_07050_09920 (shared 28.7s, time IoU 0.46, text cosine 0.76)"
+C-E021_04880_09920,duplicate,,21,Ep21 00:48.80-01:39.20,warn,weak_hook,hook score 3.0 < 4.0
+C-E021_04880_09920,duplicate,,21,Ep21 00:48.80-01:39.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on hook
+C-E016_02420_05820,duplicate,,16,Ep16 00:24.20-00:58.20,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E016_02420_05820,duplicate,,16,Ep16 00:24.20-00:58.20,warn,duplicate,"overlaps C-E016_04079_07580 (shared 17.4s, time IoU 0.34, text cosine 0.70)"
+C-E015_00750_03120,candidate,,15,Ep15 00:07.50-00:31.20,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E036_11700_14150,duplicate,,36,Ep36 01:57.00-02:21.50,warn,duplicate,"overlaps C-E036_11700_17680 (shared 24.5s, time IoU 0.41, text cosine 0.74)"
+C-E036_11700_14150,duplicate,,36,Ep36 01:57.00-02:21.50,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E036_11700_14150,duplicate,,36,Ep36 01:57.00-02:21.50,warn,missing_context,newcomer lacks: Who Juliana is to Alexander within the clip's dialogue; Who accused her
+C-E036_11700_14150,duplicate,,36,Ep36 01:57.00-02:21.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.2 on hook
+C-E036_11700_14150,duplicate,,36,Ep36 01:57.00-02:21.50,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E043_05480_09640,duplicate,,43,Ep43 00:54.80-01:36.40,warn,duplicate,"overlaps J-E042_03040_03979+E043_08600_11496 (shared 10.4s, time IoU 0.15, text cosine 0.37)"
+C-E043_05480_09640,duplicate,,43,Ep43 00:54.80-01:36.40,warn,weak_hook,hook score 3.0 < 4.0
+C-E043_05480_09640,duplicate,,43,Ep43 00:54.80-01:36.40,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E043_05480_09640,duplicate,,43,Ep43 00:54.80-01:36.40,warn,missing_context,newcomer lacks: Who Rupert is relative to Alexander; Full backstory of the ambush
+C-E043_05480_09640,duplicate,,43,Ep43 00:54.80-01:36.40,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.0 on clarity
+C-E035_03650_09150,candidate,,35,Ep35 00:36.50-01:31.50,warn,missing_context,newcomer lacks: How Alexander survived the military ambush
+C-E033_06850_09250,duplicate,,33,Ep33 01:08.50-01:32.50,warn,duplicate,"overlaps C-E033_05680_08450 (shared 16.0s, time IoU 0.45, text cosine 0.69)"
+C-E033_06850_09250,duplicate,,33,Ep33 01:08.50-01:32.50,warn,missing_context,newcomer lacks: Who is being framed (Juliana isn't named until later)
+C-E033_06850_09250,duplicate,,33,Ep33 01:08.50-01:32.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.5 on hook
+C-E033_06850_09250,duplicate,,33,Ep33 01:08.50-01:32.50,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E020_07050_10140,candidate,,20,Ep20 01:10.50-01:41.40,warn,missing_context,newcomer lacks: How Juliana lost her status; The exact relation of the characters to the estate
+C-E020_07050_10140,candidate,,20,Ep20 01:10.50-01:41.40,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E028_08230_10560,duplicate,,28,Ep28 01:22.30-01:45.60,warn,duplicate,"overlaps C-E028_03770_09280 (shared 10.5s, time IoU 0.15, text cosine 0.46)"
+C-E028_08230_10560,duplicate,,28,Ep28 01:22.30-01:45.60,warn,missing_context,newcomer lacks: Why Juliana was hiding her identity; What led to her capture
+C-E028_08230_10560,duplicate,,28,Ep28 01:22.30-01:45.60,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+C-E001_07900_10730,duplicate,,1,Ep1 01:19.00-01:47.30,warn,duplicate,"overlaps C-E001_06300_09820 (shared 19.2s, time IoU 0.43, text cosine 0.78)"
+C-E001_07900_10730,duplicate,,1,Ep1 01:19.00-01:47.30,warn,missing_context,newcomer lacks: Why the family hates Juliana; Where her groom went
+C-E001_07900_10730,duplicate,,1,Ep1 01:19.00-01:47.30,warn,possible_false_positive,scores are high but the model verdict is 'reject'
+J-E011_02300_03279+E011_05600_08400,duplicate,,"11,11",Ep11 00:23.00-00:32.80 | Ep11 00:56.00-01:24.00,warn,duplicate,"overlaps J-E011_01430_02230+E011_05600_08400 (shared 28.0s, time IoU 0.61, text cosine 0.83)"
+J-E011_02300_03279+E011_05600_08400,duplicate,,"11,11",Ep11 00:23.00-00:32.80 | Ep11 00:56.00-01:24.00,warn,missing_context,"newcomer lacks: Exact relationship between Gerald, Juliana, and Alexander; What was supposedly stolen"
+J-E011_02300_03279+E011_05600_08400,duplicate,,"11,11",Ep11 00:23.00-00:32.80 | Ep11 00:56.00-01:24.00,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E020_01520_03910,candidate,,20,Ep20 00:15.20-00:39.10,info,evidence_block_repaired,"hook: model cited 'C-E020_01520_03910', quote actually found in E020-S02-B010; repaired"
+C-E020_01520_03910,candidate,,20,Ep20 00:15.20-00:39.10,info,evidence_block_repaired,"cliffhanger: model cited 'C-E020_01520_03910', quote actually found in E020-S02-B024; repaired"
+C-E030_02600_05880,candidate,,30,Ep30 00:26.00-00:58.80,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E030_02600_05880,candidate,,30,Ep30 00:26.00-00:58.80,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E030_02600_05880,candidate,,30,Ep30 00:26.00-00:58.80,warn,missing_context,newcomer lacks: Who is the prisoner they are discussing?; What is the exact nature of their conspiracy?
+C-E030_02600_05880,candidate,,30,Ep30 00:26.00-00:58.80,warn,invalid_reference,"cliffhanger cites block E028-S01-B048, which is not in this clip"
+C-E030_02600_05880,candidate,,30,Ep30 00:26.00-00:58.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.5 on clarity
+C-E036_14580_16680,duplicate,,36,Ep36 02:25.80-02:46.80,info,evidence_block_repaired,"hook: model cited 'E036-S01-B090', quote actually found in E036-S01-B091; repaired"
+C-E036_14580_16680,duplicate,,36,Ep36 02:25.80-02:46.80,warn,duplicate,"overlaps C-E036_11700_17680 (shared 21.0s, time IoU 0.35, text cosine 0.71)"
+C-E036_14580_16680,duplicate,,36,Ep36 02:25.80-02:46.80,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E036_14580_16680,duplicate,,36,Ep36 02:25.80-02:46.80,warn,missing_context,newcomer lacks: Who Alexander's wife is; Why she is scheduled to be killed
+C-E036_14580_16680,duplicate,,36,Ep36 02:25.80-02:46.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.2 on hook
+J-E035_08980_10100+E036_00000_01120,candidate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 00:00.00-00:11.20,warn,poor_clarity,standalone clarity 4.0 < 5.0
+J-E035_08980_10100+E036_00000_01120,candidate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 00:00.00-00:11.20,warn,missing_context,newcomer lacks: Who Alexander is; Why he was presumed dead
+J-E035_08980_10100+E036_00000_01120,candidate,,"35,36",Ep35 01:29.80-01:41.00 | Ep36 00:00.00-00:11.20,info,multi_segment,joined from separate moments; check the cut feels natural
+C-E023_07380_09700,duplicate,,23,Ep23 01:13.80-01:37.00,warn,duplicate,"overlaps J-E023_01680_02750+E023_05750_08400 (shared 10.2s, time IoU 0.20, text cosine 0.54)"
+C-E023_07380_09700,duplicate,,23,Ep23 01:13.80-01:37.00,warn,missing_context,newcomer lacks: Who the Dowager Duchess is to them; Who is doing the poisoning
+C-E011_01430_03710,duplicate,,11,Ep11 00:14.30-00:37.10,info,evidence_block_repaired,"cliffhanger: model cited 'E011-S01-B033', quote actually found in E011-S01-B032; repaired"
+C-E011_01430_03710,duplicate,,11,Ep11 00:14.30-00:37.10,warn,duplicate,"overlaps J-E011_01430_02230+E011_05600_08400 (shared 8.0s, time IoU 0.16, text cosine 0.48)"
+C-E011_01430_03710,duplicate,,11,Ep11 00:14.30-00:37.10,warn,missing_context,newcomer lacks: What Gerald's past relationship with Juliana is; Why a constable is so easily swayed by Gerald
+C-E044_01739_06340,duplicate,,44,Ep44 00:17.40-01:03.40,warn,duplicate,"overlaps C-E044_04640_07040 (shared 17.0s, time IoU 0.32, text cosine 0.56)"
+C-E044_01739_06340,duplicate,,44,Ep44 00:17.40-01:03.40,warn,missing_context,newcomer lacks: What happened to cause the split three years ago
+C-E035_08980_12550,duplicate,,35,Ep35 01:29.80-02:05.50,warn,duplicate,"overlaps J-E035_08980_10100+E036_00000_01120 (shared 11.2s, time IoU 0.24, text cosine 0.40)"
+C-E035_08980_12550,duplicate,,35,Ep35 01:29.80-02:05.50,warn,missing_context,newcomer lacks: Who betrayed Alexander; Context on why his mother thought he was dead
+C-E035_08980_12550,duplicate,,35,Ep35 01:29.80-02:05.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.2 on hook
+C-E026_05580_07940,duplicate,,26,Ep26 00:55.80-01:19.40,warn,duplicate,"overlaps J-E026_05580_06670+E027_04420_07370 (shared 10.9s, time IoU 0.21, text cosine 0.39)"
+C-E026_05580_07940,duplicate,,26,Ep26 00:55.80-01:19.40,warn,weak_hook,hook score 3.0 < 4.0
+C-E026_05580_07940,duplicate,,26,Ep26 00:55.80-01:19.40,warn,missing_context,newcomer lacks: Juliana's real identity; Why Rupert and Catherine want the Duchess dead
+C-E026_05580_07940,duplicate,,26,Ep26 00:55.80-01:19.40,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.4 on hook
+C-E035_07150_09150,duplicate,,35,Ep35 01:11.50-01:31.50,warn,duplicate,"overlaps C-E035_03650_09150 (shared 20.0s, time IoU 0.36, text cosine 0.77)"
+C-E035_07150_09150,duplicate,,35,Ep35 01:11.50-01:31.50,warn,missing_context,newcomer lacks: Who specifically sold him out
+C-E031_13080_15119,duplicate,,31,Ep31 02:10.80-02:31.20,warn,duplicate,"overlaps J-E031_13800_15119+E032_12540_15438 (shared 13.2s, time IoU 0.27, text cosine 0.47)"
+C-E031_13080_15119,duplicate,,31,Ep31 02:10.80-02:31.20,warn,weak_hook,hook score 3.0 < 4.0
+C-E031_13080_15119,duplicate,,31,Ep31 02:10.80-02:31.20,warn,missing_context,newcomer lacks: Why Juliana is chained in a dungeon; Why Catherine hates Juliana so intensely
+C-E031_13080_15119,duplicate,,31,Ep31 02:10.80-02:31.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on hook
+C-E027_11020_13080,duplicate,,27,Ep27 01:50.20-02:10.80,warn,duplicate,"overlaps C-E027_12460_15050 (shared 6.2s, time IoU 0.15, text cosine 0.34)"
+C-E027_11020_13080,duplicate,,27,Ep27 01:50.20-02:10.80,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E027_11020_13080,duplicate,,27,Ep27 01:50.20-02:10.80,warn,missing_context,newcomer lacks: Who the Duchess is; Why Catherine wants to frame Juliana; Context of the ongoing medical crisis
+C-E027_11020_13080,duplicate,,27,Ep27 01:50.20-02:10.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.0 on clarity
+C-E045_02180_04180,duplicate,,45,Ep45 00:21.80-00:41.80,warn,duplicate,"overlaps C-E045_02180_07400 (shared 20.0s, time IoU 0.38, text cosine 0.75)"
+C-E045_02180_04180,duplicate,,45,Ep45 00:21.80-00:41.80,warn,missing_cliffhanger,cliffhanger score 3.0 < 4.0
+C-E045_02180_04180,duplicate,,45,Ep45 00:21.80-00:41.80,warn,missing_context,newcomer lacks: How he hid his identity and why he revealed it now
+C-E045_02180_04180,duplicate,,45,Ep45 00:21.80-00:41.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.8 on emotion
+C-E027_03180_05560,duplicate,,27,Ep27 00:31.80-00:55.60,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E027_03180_05560,duplicate,,27,Ep27 00:31.80-00:55.60,warn,duplicate,"overlaps J-E026_05580_06670+E027_04420_07370 (shared 11.4s, time IoU 0.22, text cosine 0.59)"
+C-E027_03180_05560,duplicate,,27,Ep27 00:31.80-00:55.60,warn,missing_context,newcomer lacks: Who is Juliana's husband?; Why are Catherine and the blond nobleman hostile toward Juliana?
+C-E027_05860_09240,duplicate,,27,Ep27 00:58.60-01:32.40,warn,duplicate,"overlaps J-E026_05580_06670+E027_04420_07370 (shared 15.1s, time IoU 0.26, text cosine 0.56)"
+C-E027_05860_09240,duplicate,,27,Ep27 00:58.60-01:32.40,warn,missing_context,newcomer lacks: Whose medicine it is and who the Duchess is; The prior relationship between Juliana and Catherine
+C-E036_09650_14800,duplicate,,36,Ep36 01:36.50-02:28.00,info,evidence_block_repaired,"hook: model cited 'E036-S01-B059', quote actually found in E036-S01-B060; repaired"
+C-E036_09650_14800,duplicate,,36,Ep36 01:36.50-02:28.00,warn,duplicate,"overlaps C-E036_11700_17680 (shared 31.0s, time IoU 0.39, text cosine 0.75)"
+C-E036_09650_14800,duplicate,,36,Ep36 01:36.50-02:28.00,warn,weak_hook,hook score 3.0 < 4.0
+C-E036_09650_14800,duplicate,,36,Ep36 01:36.50-02:28.00,warn,missing_context,newcomer lacks: Who framed her and why; Where Alexander has been
+C-E036_09650_14800,duplicate,,36,Ep36 01:36.50-02:28.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on hook
+C-E021_03100_05300,candidate,,21,Ep21 00:31.00-00:53.00,info,evidence_block_repaired,"hook: model cited 'E015-S01-B020', quote actually found in E021-S01-B020; repaired"
+C-E021_03100_05300,candidate,,21,Ep21 00:31.00-00:53.00,info,evidence_block_repaired,"cliffhanger: model cited 'E015-S01-B010', quote actually found in E021-S03-B010; repaired"
+C-E021_03100_05300,candidate,,21,Ep21 00:31.00-00:53.00,warn,missing_context,newcomer lacks: Who Toby is; What illness he has
+C-E038_03950_08791,candidate,,38,Ep38 00:39.50-01:27.91,warn,weak_hook,hook score 2.0 < 4.0
+C-E038_03950_08791,candidate,,38,Ep38 00:39.50-01:27.91,warn,missing_context,newcomer lacks: Who she is married to (Alexander is mentioned only by name); Who is executing her and why
+C-E038_03950_08791,candidate,,38,Ep38 00:39.50-01:27.91,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.0 on hook
+C-E043_04780_06800,duplicate,,43,Ep43 00:47.80-01:08.00,info,evidence_block_repaired,"hook: model cited 'E043-S01-B040', quote actually found in E043-S01-B041; repaired"
+C-E043_04780_06800,duplicate,,43,Ep43 00:47.80-01:08.00,warn,duplicate,"overlaps C-E043_02180_06800 (shared 20.2s, time IoU 0.44, text cosine 0.76)"
+C-E043_04780_06800,duplicate,,43,Ep43 00:47.80-01:08.00,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E043_04780_06800,duplicate,,43,Ep43 00:47.80-01:08.00,warn,missing_context,newcomer lacks: What the leak or treason specifically involves; Who Alexander is relative to these accused individuals
+C-E043_04780_06800,duplicate,,43,Ep43 00:47.80-01:08.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on clarity
+C-E007_03279_09000,duplicate,,7,Ep7 00:32.80-01:30.00,warn,duplicate,"overlaps C-E007_06150_09000 (shared 28.5s, time IoU 0.50, text cosine 0.85)"
+C-E007_03279_09000,duplicate,,7,Ep7 00:32.80-01:30.00,warn,weak_hook,hook score 2.0 < 4.0
+C-E007_03279_09000,duplicate,,7,Ep7 00:32.80-01:30.00,warn,missing_context,newcomer lacks: Exact relationship between Gerald and Juliana; Why Juliana fell from status; Who the scarred man is
+C-E031_07759_10330,duplicate,,31,Ep31 01:17.60-01:43.30,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E031_07759_10330,duplicate,,31,Ep31 01:17.60-01:43.30,warn,duplicate,"overlaps C-E031_09120_12200 (shared 12.1s, time IoU 0.27, text cosine 0.45)"
+C-E031_07759_10330,duplicate,,31,Ep31 01:17.60-01:43.30,warn,weak_hook,hook score 3.0 < 4.0
+C-E031_07759_10330,duplicate,,31,Ep31 01:17.60-01:43.30,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E031_07759_10330,duplicate,,31,Ep31 01:17.60-01:43.30,warn,missing_context,newcomer lacks: Why is Juliana chained in a dungeon?; What is the history between Catherine and Juliana?
+C-E031_07759_10330,duplicate,,31,Ep31 01:17.60-01:43.30,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on hook
+C-E020_01520_07420,duplicate,,20,Ep20 00:15.20-01:14.20,warn,duplicate,"overlaps C-E020_01520_03910 (shared 23.9s, time IoU 0.41, text cosine 0.58)"
+C-E020_01520_07420,duplicate,,20,Ep20 00:15.20-01:14.20,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E020_01520_07420,duplicate,,20,Ep20 00:15.20-01:14.20,warn,missing_context,newcomer lacks: How Juliana is related to the noble family; The exact nature of Rupert and Catherine's plot against Alexander
+C-E020_01520_07420,duplicate,,20,Ep20 00:15.20-01:14.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.5 on clarity
+C-E023_02750_08400,duplicate,,23,Ep23 00:27.50-01:24.00,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E023_02750_08400,duplicate,,23,Ep23 00:27.50-01:24.00,warn,duplicate,"overlaps J-E023_01680_02750+E023_05750_08400 (shared 26.5s, time IoU 0.39, text cosine 0.72)"
+C-E023_02750_08400,duplicate,,23,Ep23 00:27.50-01:24.00,warn,weak_hook,hook score 3.0 < 4.0
+C-E031_00950_05080,candidate,,31,Ep31 00:09.50-00:50.80,warn,weak_hook,hook score 3.0 < 4.0
+C-E031_00950_05080,candidate,,31,Ep31 00:09.50-00:50.80,warn,missing_cliffhanger,cliffhanger score 3.0 < 4.0
+C-E031_00950_05080,candidate,,31,Ep31 00:09.50-00:50.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on emotion
+C-E006_05820_10600,candidate,,6,Ep6 00:58.20-01:46.00,warn,weak_hook,hook score 3.0 < 4.0
+C-E006_05820_10600,candidate,,6,Ep6 00:58.20-01:46.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on hook
+C-E028_01019_06480,duplicate,,28,Ep28 00:10.20-01:04.80,warn,missing_evidence,cliffhanger: model gave no evidence quote
+C-E028_01019_06480,duplicate,,28,Ep28 00:10.20-01:04.80,warn,duplicate,"overlaps C-E028_03770_09280 (shared 27.1s, time IoU 0.33, text cosine 0.50)"
+C-E028_01019_06480,duplicate,,28,Ep28 00:10.20-01:04.80,warn,weak_hook,hook score 3.0 < 4.0
+C-E028_01019_06480,duplicate,,28,Ep28 00:10.20-01:04.80,warn,missing_context,"newcomer lacks: What is the prior relationship between Rupert, Catherine, and Juliana?; Why do Rupert and Catherine want to frame Juliana?"
+C-E028_01019_06480,duplicate,,28,Ep28 00:10.20-01:04.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.0 on hook
+C-E033_05740_11150,duplicate,,33,Ep33 00:57.40-01:51.50,warn,duplicate,"overlaps C-E033_05680_08450 (shared 27.1s, time IoU 0.50, text cosine 0.80)"
+C-E033_05740_11150,duplicate,,33,Ep33 00:57.40-01:51.50,warn,weak_hook,hook score 2.0 < 4.0
+C-E033_05740_11150,duplicate,,33,Ep33 00:57.40-01:51.50,warn,missing_context,newcomer lacks: Who Juliana is; The specific stakes of the witchcraft accusation
+C-E033_05740_11150,duplicate,,33,Ep33 00:57.40-01:51.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.0 on hook
+C-E025_07950_11440,duplicate,,25,Ep25 01:19.50-01:54.40,warn,duplicate,"overlaps C-E025_04700_10700 (shared 27.5s, time IoU 0.41, text cosine 0.72)"
+C-E025_07950_11440,duplicate,,25,Ep25 01:19.50-01:54.40,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E025_07950_11440,duplicate,,25,Ep25 01:19.50-01:54.40,warn,missing_context,newcomer lacks: Where they are; Who is being poisoned and why
+C-E037_02320_05720,candidate,,37,Ep37 00:23.20-00:57.20,warn,weak_hook,hook score 3.0 < 4.0
+C-E037_02320_05720,candidate,,37,Ep37 00:23.20-00:57.20,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E037_02320_05720,candidate,,37,Ep37 00:23.20-00:57.20,warn,missing_context,newcomer lacks: Who Juliana is to these people; Why they want her executed
+C-E037_02320_05720,candidate,,37,Ep37 00:23.20-00:57.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.5 on emotion
+C-E020_00000_02420,duplicate,,20,Ep20 00:00.00-00:24.20,warn,missing_evidence,hook: model gave no evidence quote
+C-E020_00000_02420,duplicate,,20,Ep20 00:00.00-00:24.20,warn,duplicate,"overlaps C-E020_01520_03910 (shared 9.0s, time IoU 0.23, text cosine 0.35)"
+C-E020_00000_02420,duplicate,,20,Ep20 00:00.00-00:24.20,warn,weak_hook,hook score 2.0 < 4.0
+C-E020_00000_02420,duplicate,,20,Ep20 00:00.00-00:24.20,warn,missing_context,newcomer lacks: Who Alexander is; Where Juliana is
+C-E020_00000_02420,duplicate,,20,Ep20 00:00.00-00:24.20,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.5 on clarity
+C-E011_02730_08400,duplicate,,11,Ep11 00:27.30-01:24.00,warn,duplicate,"overlaps J-E011_01430_02230+E011_05600_08400 (shared 28.0s, time IoU 0.43, text cosine 0.70)"
+C-E011_02730_08400,duplicate,,11,Ep11 00:27.30-01:24.00,warn,weak_hook,hook score 2.0 < 4.0
+C-E011_02730_08400,duplicate,,11,Ep11 00:27.30-01:24.00,warn,poor_clarity,standalone clarity 4.0 < 5.0
+C-E011_02730_08400,duplicate,,11,Ep11 00:27.30-01:24.00,warn,missing_context,newcomer lacks: How Alexander and Gerald are related; What was supposedly stolen
+C-E011_02730_08400,duplicate,,11,Ep11 00:27.30-01:24.00,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.5 on clarity
+C-E047_00000_02680,duplicate,,47,Ep47 00:00.00-00:26.80,warn,duplicate,"overlaps C-E047_02150_05980 (shared 5.3s, time IoU 0.09, text cosine 0.35)"
+C-E047_00000_02680,duplicate,,47,Ep47 00:00.00-00:26.80,warn,weak_hook,hook score 2.0 < 4.0
+C-E047_00000_02680,duplicate,,47,Ep47 00:00.00-00:26.80,warn,missing_context,newcomer lacks: The relationship between Catherine and Rupert
+C-E047_00000_02680,duplicate,,47,Ep47 00:00.00-00:26.80,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.5 on clarity
+C-E036_02900_08550,duplicate,,36,Ep36 00:29.00-01:25.50,info,evidence_block_repaired,"cliffhanger: model cited 'E036-S01-B051', quote actually found in E036-S01-B027; repaired"
+C-E036_02900_08550,duplicate,,36,Ep36 00:29.00-01:25.50,warn,cliffhanger_early,cited cliffhanger ends 37.0s before the cut (window 6s)
+C-E036_02900_08550,duplicate,,36,Ep36 00:29.00-01:25.50,warn,duplicate,"overlaps C-E036_05200_10550 (shared 33.5s, time IoU 0.44, text cosine 0.80)"
+C-E036_02900_08550,duplicate,,36,Ep36 00:29.00-01:25.50,warn,weak_hook,hook score 3.0 < 4.0
+C-E036_02900_08550,duplicate,,36,Ep36 00:29.00-01:25.50,warn,poor_clarity,standalone clarity 3.0 < 5.0
+C-E036_02900_08550,duplicate,,36,Ep36 00:29.00-01:25.50,warn,missing_context,newcomer lacks: Who Rupert and Catherine are; What Ashbourne is; Why Alexander was targeted
+C-E036_02900_08550,duplicate,,36,Ep36 00:29.00-01:25.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 4.8 on clarity
+C-E031_05480_11140,duplicate,,31,Ep31 00:54.80-01:51.40,warn,duplicate,"overlaps C-E031_09120_12200 (shared 20.2s, time IoU 0.30, text cosine 0.51)"
+C-E031_05480_11140,duplicate,,31,Ep31 00:54.80-01:51.40,warn,weak_hook,hook score 2.0 < 4.0
+C-E031_05480_11140,duplicate,,31,Ep31 00:54.80-01:51.40,warn,missing_cliffhanger,cliffhanger score 3.0 < 4.0
+C-E031_05480_11140,duplicate,,31,Ep31 00:54.80-01:51.40,warn,missing_context,newcomer lacks: Why Juliana is imprisoned; Who Catherine is relative to Juliana
+C-E043_02180_04250,duplicate,,43,Ep43 00:21.80-00:42.50,warn,duplicate,"overlaps C-E043_02180_06800 (shared 20.7s, time IoU 0.45, text cosine 0.83)"
+C-E043_02180_04250,duplicate,,43,Ep43 00:21.80-00:42.50,warn,weak_hook,hook score 3.0 < 4.0
+C-E043_02180_04250,duplicate,,43,Ep43 00:21.80-00:42.50,warn,poor_clarity,standalone clarity 3.0 < 5.0
+C-E043_02180_04250,duplicate,,43,Ep43 00:21.80-00:42.50,warn,missing_context,newcomer lacks: What the treasonous plot entails; What history exists between Alexander and Rupert
+C-E043_02180_04250,duplicate,,43,Ep43 00:21.80-00:42.50,info,llm_heuristic_disagreement,LLM and heuristic differ by 5.5 on hook

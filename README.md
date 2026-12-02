@@ -56,7 +56,7 @@ Model name comes from `GEMINI_MODEL`. Responses are cached in `.llm_cache/` so r
 
 ## Guarantees
 - Candidates are built from parsed blocks; the LLM never returns timestamps, and any it returns are ignored.
-- Evidence quotes from the model must be exact substrings of the clip, else an error flag rejects the candidate.
+- Evidence is grounded in Python (`evidence.py`): a hook/cliffhanger quote must appear in the clip (punctuation-insensitive, may span consecutive spoken lines), else the candidate is rejected; a wrong block id is repaired from the quote and logged; an unsupported emotion quote is only a warning; a cited hook later than 3s or cliffhanger earlier than 6s from the end is flagged.
 - Every segment is re-validated against the parsed screenplay (episode exists, within duration, no mid-line cuts, ordered, 20-60s total).
 
 ## Known limits (read before trusting scores)

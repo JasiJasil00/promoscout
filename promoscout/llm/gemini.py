@@ -30,7 +30,7 @@ class GeminiClient(LLMClient):
                 "contents": [{"role": "user", "parts": [{"text": user}]}],
                 "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
         try:
-            r = requests.post(URL.format(model=self.model), json=body, timeout=self.timeout,
+            r = requests.post(URL.format(model=self.model), json=body, timeout=(10, 60),
                               headers={"x-goog-api-key": self.api_key, "Content-Type": "application/json"})
         except requests.RequestException as e:
             raise _Err(f"network error: {e}")
@@ -39,6 +39,8 @@ class GeminiClient(LLMClient):
         if r.status_code != 200:
             raise _Err(f"HTTP {r.status_code}: {r.text[:300]}", retryable=False)
         try:
-            return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            cand = r.json()["candidates"][0]
+            self.last_meta = {"finish_reason": cand.get("finishReason"), "usage": r.json().get("usageMetadata")}
+            return cand["content"]["parts"][0]["text"]
         except (KeyError, IndexError, ValueError) as e:
             raise _Err(f"unexpected response shape: {r.text[:300]}")

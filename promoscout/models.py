@@ -93,8 +93,7 @@ class LLMJudgment(BaseModel):
     confidence: float = Field(default=0.5, ge=0, le=1)
     verdict: Literal["post", "maybe", "reject"] = "maybe"
     pair_coherent: Optional[bool] = None
-    pair_reason: str = ""
-
+    pair_reason: Optional[str] = ""
 
 class ScoreCard(BaseModel):
     hook: float = 0
@@ -126,6 +125,8 @@ class Candidate(BaseModel):
     rank: Optional[int] = None
     tier: Optional[str] = None
     duplicate_of: Optional[str] = None
+    adjusted_score: Optional[float] = None   # score after the diversity penalty (approved only)
+    rank_note: str = ""                      # why this rank: raw score minus penalties
     hook: str = ""
     cliffhanger: str = ""
     why: str = ""

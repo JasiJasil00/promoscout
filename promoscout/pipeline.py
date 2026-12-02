@@ -7,6 +7,7 @@ from .analysis import analyze_episodes
 from .candidates import generate_windows, generate_joined
 from .validate import validate_candidate
 from .judge import judge_candidates
+from .evidence import ground_evidence
 from .scoring import apply_scores, select_and_rank
 from .dedupe import mark_duplicates
 from .audit import audit_candidate
@@ -47,11 +48,14 @@ def run_pipeline(inputs, cfg: dict | None = None, llm=None, title: str = "Untitl
         valid = [c for c in cands if not any(f.severity == "error" for f in c.flags)]
         notes += judge_candidates(valid, eps, llm, title, cfg["llm"]["batch_size"], progress)
         for c in valid:
+            if c.llm is not None:
+                c.flags += ground_evidence(c, cfg["audit"])
+        for c in valid:
             if c.llm is None:
                 c.flags.append(AuditFlag(code="llm_failed", severity="warn", message="no valid LLM judgment; scored by heuristics"))
     for c in cands:
         apply_scores(c, cfg["weights"], cfg["audit"]["disagreement"])
-    mark_duplicates(cands, cfg["dedupe"]["time_iou"], cfg["dedupe"]["text_cosine"])
+    mark_duplicates(cands, cfg["dedupe"]["time_iou"], cfg["dedupe"]["text_cosine"], cfg["dedupe"].get("max_shared_s"))
     for c in cands:
         audit_candidate(c, cfg)
     select_and_rank(cands, cfg)

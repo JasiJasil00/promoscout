@@ -12,7 +12,7 @@ selection:
   min_total: 0.0               # raise to demand a quality floor
   tiers: {A: 5, B: 10}         # first 5 = tier A, next 10 = B, rest C
   diversity_penalty: {same_episode: 3.0, same_scene: 5.0}
-dedupe: {time_iou: 0.30, text_cosine: 0.60}
-audit: {weak_hook: 4.0, weak_cliffhanger: 4.0, poor_clarity: 5.0, disagreement: 4.0}
-llm: {batch_size: 8, min_interval_s: 4.0, max_retries: 4}
+dedupe: {time_iou: 0.30, text_cosine: 0.60, max_shared_s: 5.0}
+audit: {weak_hook: 4.0, weak_cliffhanger: 4.0, poor_clarity: 5.0, disagreement: 4.0, hook_window_s: 3.0, cliffhanger_window_s: 6.0, missing_context_items: 3, missing_context_clarity: 6.0}
+llm: {batch_size: 8, min_interval_s: 4.0, max_retries: 2}
 aliases_file: aliases.yaml

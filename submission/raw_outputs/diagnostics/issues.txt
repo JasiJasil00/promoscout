@@ -1,0 +1,26 @@
+== A. DOES THE CITED BLOCK ID MATCH THE CITED QUOTE? (all LLM-judged candidates)
+columns: id_in_clip, quote_in_clip, quote_in_cited_block -> count
+hook {(True, False, False): 1, (True, True, False): 2, (True, True, True): 187}
+cliffhanger {(False, False, False): 2, (True, False, False): 8, (True, True, False): 3, (True, True, True): 177}
+(True,True,True)=fully consistent. (False,True,False)=wrong id but the quote IS in the clip (a bookkeeping slip).
+(x,False,False)=quote not in the clip at all (possible fabrication).
+
+== B. REJECTED CANDIDATES: what did we throw away?
+rejected=0; lowest approved total=67.5; rejected that scored >= that floor: 0
+rejection reasons: {}
+
+== C. APPROVED PAIRS THAT SHARE FOOTAGE (>=3s)
+
+== D. missing_context: how informative is it?
+items per candidate (count of candidates): {1: 68, 2: 118, 3: 4}
+ rank 1 example: ['Why Juliana is imprisoned in the dungeon']
+ rank 2 example: ['Why Alexander is being arrested for grand theft', 'The exact history of enmity between Clarissa and Juliana']
+ rank 3 example: ['How did Alexander survive being presumed dead?']
+
+== E. VERDICTS AND WEAK APPROVALS
+verdict all: {'post': 49, 'maybe': 88, 'reject': 53} | approved: {'post': 13, 'maybe': 7}
+
+== F. RANK vs TOTAL (diversity penalty effect)
+rank order by selection : [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+same list sorted by total: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+rank/total pairs: [(1, 80), (2, 80), (3, 79), (4, 78), (5, 78), (6, 77), (7, 75), (8, 72), (9, 72), (10, 72), (11, 70), (12, 70), (13, 70), (14, 69), (15, 69), (16, 68), (17, 68), (18, 68), (19, 68), (20, 68)]

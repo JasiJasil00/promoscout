@@ -17,7 +17,8 @@ def candidates_df(r: RunResult) -> pd.DataFrame:
             "rank": c.rank, "tier": c.tier, "status": c.status, "candidate_id": c.candidate_id, "origin": c.origin,
             "episodes": ",".join(str(s.episode) for s in c.segments), "segments": seg_str(c),
             "start_first": c.segments[0].start, "end_last": c.segments[-1].end, "duration_s": c.duration,
-            "total": c.scores.total, "hook_score": c.scores.hook, "cliffhanger_score": c.scores.cliffhanger,
+            "total": c.scores.total, "adjusted_score": c.adjusted_score, "rank_note": c.rank_note,
+            "hook_score": c.scores.hook, "cliffhanger_score": c.scores.cliffhanger,
             "clarity_score": c.scores.clarity, "emotion_score": c.scores.emotion, "confidence": c.scores.confidence,
             "score_source": c.scores.source, "hook": c.hook, "cliffhanger": c.cliffhanger, "why_it_works": c.why,
             "flags": "; ".join(f"{f.code}" for f in c.flags), "duplicate_of": c.duplicate_of or ""})

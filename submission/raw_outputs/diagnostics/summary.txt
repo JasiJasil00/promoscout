@@ -1,0 +1,60 @@
+RUN INFO: llm:gemini:gemini-3.5-flash-lite | heuristic run: deterministic
+
+== 1. COVERAGE
+heuristic: candidates=190 approved=20 score_source(all)={'deterministic': 190} score_source(approved)={'deterministic': 20}
+llm run: candidates=190 approved=20 score_source(all)={'llm': 190} score_source(approved)={'llm': 20}
+status counts (llm run): {'approved': 20, 'duplicate': 128, 'candidate': 42}
+
+== 2. OVERLAP OF TOP-20 LISTS
+identical candidate ids in both lists: 4  | llm picks overlapping a heuristic pick (IoU>=0.3): 9
+identical ids: ['C-E001_06300_09820', 'C-E015_04740_07259', 'J-E011_01430_02230+E011_05600_08400', 'J-E046_07800_08900+E047_07150_09880']
+
+== 3. SCORE DISTRIBUTIONS (llm run, approved)
+hook         mean=7.25 min=6.0 max=9.0  count>=9: 1
+cliffhanger  mean=7.45 min=6.0 max=10.0  count>=9: 5
+clarity      mean=6.6 min=6.0 max=8.0  count>=9: 0
+emotion      mean=7.9 min=7.0 max=9.0  count>=9: 4
+total: mean 72.45 min 67.5 max 79.5
+mean (llm - heuristic) over ALL llm-scored candidates:
+  hook         -1.58  (n=190)
+  cliffhanger  1.04  (n=190)
+  clarity      -1.84  (n=190)
+  emotion      2.37  (n=190)
+joined (multi-segment) among approved: 7 of 20
+
+== 4. FLAGS
+all candidates: {'llm_heuristic_disagreement': 69, 'multi_segment': 40, 'evidence_block_repaired': 47, 'missing_evidence': 10, 'unsupported_interpretation': 2, 'invalid_reference': 2, 'duplicate': 128, 'missing_context': 79, 'possible_false_positive': 26, 'weak_hook': 26, 'poor_clarity': 19, 'cliffhanger_early': 3, 'missing_cliffhanger': 3}
+approved only: {'llm_heuristic_disagreement': 7, 'multi_segment': 7, 'evidence_block_repaired': 10, 'missing_evidence': 2, 'unsupported_interpretation': 1, 'invalid_reference': 1}
+
+== 5. TIMING OF CITED EVIDENCE (checked from the clip text, not by the model)
+approved whose cited HOOK starts >3s after the clip start (rank, seconds): []
+approved whose cited CLIFFHANGER ends >6s before the clip end (rank, seconds): []
+
+== 6. APPROVED PROMOS (llm run)
+rank tier segments | dur | total | hook/cliff/clar/emo | conf | verdict | warn+error flags
+  1 A Ep31 02:18.00-02:31.20 | Ep32 02:05.40-02:34.38 | 42s | 80 | 7/10/6/9 | 0.66 | post | -
+  2 A Ep12 00:26.80-00:35.20 | Ep13 00:24.20-00:52.60 | 37s | 80 | 8/9/6/9 | 0.66 | post | -
+  3 A Ep36 01:57.00-02:56.80 | 60s | 79 | 7/9/7/9 | 0.66 | post | missing_evidence
+  4 A Ep1 01:03.00-01:38.20 | 35s | 78 | 9/6/8/9 | 0.66 | post | -
+  5 A Ep45 01:20.50-02:01.75 | 41s | 78 | 7/9/7/8 | 0.66 | post | -
+  6 B Ep28 00:37.70-01:32.80 | 55s | 77 | 8/7/8/8 | 0.92 | post | -
+  7 B Ep42 00:30.40-00:39.80 | Ep43 01:26.00-01:54.96 | 38s | 75 | 7/9/6/8 | 0.9 | post | -
+  8 B Ep44 00:46.40-01:10.40 | 24s | 72 | 7/8/6/8 | 0.95 | post | -
+  9 B Ep46 01:18.00-01:29.00 | Ep47 01:11.50-01:38.80 | 38s | 72 | 8/7/6/8 | 0.9 | post | -
+ 10 B Ep34 00:35.30-01:30.00 | 55s | 72 | 8/6/7/8 | 0.5 | maybe | -
+ 11 B Ep16 00:40.80-01:15.80 | 35s | 70 | 8/6/7/7 | 0.9 | post | unsupported_interpretation
+ 12 B Ep11 00:14.30-00:22.30 | Ep11 00:56.00-01:24.00 | 36s | 70 | 7/7/7/7 | 0.9 | maybe | -
+ 13 B Ep21 00:03.50-00:15.00 | Ep21 01:10.50-01:39.20 | 40s | 70 | 7/7/7/7 | 0.9 | post | -
+ 14 B Ep15 00:47.40-01:12.60 | 25s | 69 | 8/6/6/8 | 0.95 | post | -
+ 15 B Ep18 01:21.50-01:45.00 | 24s | 69 | 8/6/6/8 | 0.95 | post | -
+ 16 C Ep29 00:26.80-01:14.30 | 48s | 68 | 6/7/7/8 | 0.35 | maybe | -
+ 17 C Ep3 00:08.50-01:03.50 | 55s | 68 | 6/7/7/8 | 0.9 | maybe | missing_evidence,invalid_reference
+ 18 C Ep27 02:04.60-02:30.50 | 26s | 68 | 6/8/6/7 | 0.35 | maybe | -
+ 19 C Ep33 00:56.80-01:24.50 | 28s | 68 | 7/7/6/7 | 0.9 | maybe | -
+ 20 C Ep23 00:16.80-00:27.50 | Ep23 00:57.50-01:24.00 | 37s | 68 | 6/8/6/7 | 0.9 | maybe | -
+
+== 7. RAW LLM LOG
+records: 24 | cached: 24 | with errors: 0
+error types: {}
+
+Parse warnings: {'22': ['E022-S01-B023: timing 41.5-42.8 outside scene 0.0-42.5']}

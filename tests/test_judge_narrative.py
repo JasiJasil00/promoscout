@@ -27,13 +27,15 @@ def test_mock_roundtrip_fills_judgments():
     _, em, cs = setup(); judge_candidates(cs, em, MockClient(), "T", 8)
     assert all(c.llm is not None for c in cs)
 
-def test_fabricated_quote_and_bad_block_reference_flagged_as_errors():
+def test_fabricated_quote_is_an_error_but_a_wrong_block_id_is_repaired():
+    from promoscout.evidence import ground_evidence
     _, em, cs = setup()
     def mut(r): r[0]["hook"]["evidence_quote"] = "A line the screenplay never contains"; r[0]["cliffhanger"]["block_id"] = "E099-S01-B001"
     cl = Scripted(lambda n, u: good(u, mut)); judge_candidates(cs, em, cl, "T", 8)
-    apply_scores(cs[0], CFG["weights"], 4); audit_candidate(cs[0], CFG)
-    codes = {f.code for f in cs[0].flags if f.severity == "error"}
-    assert codes == {"unsupported_interpretation", "invalid_reference"}
+    c = cs[0]; c.flags += ground_evidence(c, CFG["audit"])
+    apply_scores(c, CFG["weights"], 4); audit_candidate(c, CFG)
+    assert {f.code for f in c.flags if f.severity == "error"} == {"unsupported_interpretation"}
+    assert any(f.code == "evidence_block_repaired" for f in c.flags)      # id fixed from the (genuine) quote
 
 def test_model_supplied_timestamps_are_ignored():
     _, em, cs = setup(); before = [c.segments[0].model_dump() for c in cs]

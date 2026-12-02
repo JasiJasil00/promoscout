@@ -86,7 +86,7 @@ with tabs[1]:
 with tabs[2]:
     show = st.radio("Show", ["approved", "all candidates"], horizontal=True)
     df = approved if show == "approved" else cdf
-    st.dataframe(df[["rank", "tier", "status", "episodes", "segments", "duration_s", "total", "hook", "cliffhanger", "why_it_works"]],
+    st.dataframe(df[["rank", "tier", "status", "episodes", "segments", "duration_s", "total", "adjusted_score", "rank_note", "hook", "cliffhanger", "why_it_works"]],
                  width="stretch", hide_index=True)
     st.subheader("Segment details and source text")
     for c in (res.approved if show == "approved" else res.candidates)[:40]:

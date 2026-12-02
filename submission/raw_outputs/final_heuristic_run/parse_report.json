@@ -1,0 +1,14 @@
+{
+  "ingest": {
+    "files_seen": 50,
+    "episodes_parsed": 50,
+    "skipped": [],
+    "errors": []
+  },
+  "notes": [],
+  "episode_warnings": {
+    "22": [
+      "E022-S01-B023: timing 41.5-42.8 outside scene 0.0-42.5"
+    ]
+  }
+}

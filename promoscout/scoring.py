@@ -28,28 +28,41 @@ def apply_scores(c: Candidate, w: dict, disagreement: float) -> None:
     c.why = l.one_line_why
 
 
+def _scenes(c: Candidate) -> set:
+    return {(s.episode, b.split("-")[1]) for s in c.segments for b in s.block_ids}
+
+
+def _penalty(c: Candidate, chosen: list[Candidate], pen: dict) -> tuple[float, list[str]]:
+    eps, scenes = {s.episode for s in c.segments}, _scenes(c)
+    total, parts = 0.0, []
+    for rank, x in enumerate(chosen, 1):
+        if eps & {s.episode for s in x.segments}:
+            total += pen["same_episode"]; parts.append(f"- {pen['same_episode']:g} same episode as #{rank}")
+        if scenes & _scenes(x):
+            total += pen["same_scene"]; parts.append(f"- {pen['same_scene']:g} same scene as #{rank}")
+    return total, parts
+
+
 def select_and_rank(cands: list[Candidate], cfg: dict) -> None:
-    """Greedy selection with a diversity penalty. Sets status/rank/tier. Raw totals are never altered."""
+    """Greedy selection with a diversity penalty. Sets status/rank/tier and explains the rank.
+    Raw totals are never altered; `adjusted_score` and `rank_note` show what the penalty did."""
     sel = cfg["selection"]; pen = sel["diversity_penalty"]
     pool = [c for c in cands if c.status == "candidate" and not any(f.severity == "error" for f in c.flags)]
     for c in cands:
         if c.status == "candidate" and c not in pool: c.status = "rejected"
     chosen: list[Candidate] = []
-    scene_of = lambda c: {(s.episode, b.split("-")[1]) for s in c.segments for b in s.block_ids}
     while pool and len(chosen) < sel["approved_target"]:
-        def adj(c):
-            eps = {s.episode for s in c.segments}
-            a = c.scores.total
-            a -= pen["same_episode"] * sum(1 for x in chosen if eps & {s.episode for s in x.segments})
-            a -= pen["same_scene"] * sum(1 for x in chosen if scene_of(c) & scene_of(x))
-            return a
-        best = max(pool, key=adj); pool.remove(best)
+        scored = {id(c): (c.scores.total - _penalty(c, chosen, pen)[0]) for c in pool}
+        best = max(pool, key=lambda c: scored[id(c)]); pool.remove(best)
         if best.scores.total < sel["min_total"]:
             best.status = "rejected"; continue
         if best.llm is not None and best.llm.verdict == "reject":
             best.status = "rejected"; continue
         if best.origin == "joined" and best.llm is not None and best.llm.pair_coherent is False:
             best.status = "rejected"; continue
+        p, parts = _penalty(best, chosen, pen)
+        best.adjusted_score = round(best.scores.total - p, 2)
+        best.rank_note = (f"raw {best.scores.total:.1f} " + " ".join(parts) + f" = {best.adjusted_score:.1f}") if parts else "no diversity penalty"
         chosen.append(best)
     tiers = sel["tiers"]
     for i, c in enumerate(chosen, 1):
